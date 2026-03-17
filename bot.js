@@ -1,10 +1,10 @@
 const TelegramBot = require('node-telegram-bot-api');
 
 // Bot tokeni
-const token = '8598676893:AAElUKnA2EiH6fUy6BhXUhgiIIrwRnyCCKw';
+const token = '8690885470:AAHXJARnDBxVAaf_sJHosonCiDYdoRiceoE';
 
 // Murojaatlarni qabul qiladigan guruh ID raqami
-const ADMIN_GROUP_ID = '-5231749653';
+const ADMIN_GROUP_ID = '-4890380571';
 
 // Botni ishga tushirish
 const bot = new TelegramBot(token, { polling: true });
